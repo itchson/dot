@@ -1,6 +1,6 @@
 <h1 align="center">Dot</h1>
 
-<p align="center">A fan-made fidget toy for your browser and desktop.</p>
+<p align="center"><strong>OpenAI Fan-made</strong> &nbsp;·&nbsp; A little fidget toy for your desktop and browser.</p>
 
 <p align="center">
   <strong><a href="https://itchson.github.io/dot/">Play in your browser</a></strong>
@@ -11,34 +11,44 @@
 </p>
 
 <p align="center">
-  <a href="https://itchson.github.io/dot/"><img width="49%" src="docs/stretch.gif" alt="Dot stretches an eye and cheek, then springs back"><img width="49%" src="docs/spin.gif" alt="Dot winks, spins around and settles"></a>
+  <a href="https://itchson.github.io/dot/"><img src="docs/desktop.gif" width="100%" alt="On a black desktop, the pointer selects Spin, carries Dot across the screen and opens the controls again."></a>
 </p>
 
-Flick Dot across the screen. Pull a cheek and let go to launch it. Leave it alone for a minute and you might catch a yawn.
-
-In the browser, Dot plays on a black stage. On Windows, it floats over your apps. You can click through the space around it, carry it between displays, or leave it asleep in a corner.
-
-## Play
-
-| Gesture | What happens |
-| --- | --- |
-| Left-drag | Carry Dot. Release in motion to throw, or pause to set it down. |
-| Right-drag | Stretch the body or either eye. Release to launch along the pull. |
-| Hold **Shift** | Keep up to six stretches pinned. Release Shift to spring back. |
-| Click an eye | Wink. |
-| Double-click | Spin. |
-| **A** or **1**–**4** | Switch between Auto, Calm, Curious, Playful and Sleepy. |
-| **M** | Toggle sound. |
-
-**In the browser**, press **F** for full screen. Click the black background to bring back the controls. On a touch screen, drag to stretch and use **Pin** to hold a pose.
+Dot floats over your windows. Flick it across the screen, drag it over to a second display or leave it in a corner. After a quiet minute, you might catch a yawn.
 
 ## Desktop Dot Companion
 
-1. [Download Desktop Dot Companion for Windows x64](https://github.com/itchson/dot/releases/latest/download/Desktop-Dot-Companion-x64.zip) and extract the whole folder.
+1. [Download the Windows x64 ZIP](https://github.com/itchson/dot/releases/latest/download/Desktop-Dot-Companion-x64.zip) and extract the whole folder.
 2. Open **Dot.exe**. Keep the DLLs beside it.
-3. Right-click Dot or click its notification area icon to change size, recenter, mute or quit.
+3. **Right-click Dot** or click its notification area icon to change size, recenter, mute or quit.
+
+The black background in the demo is for clarity. On your desktop, the space around Dot is transparent and clicks go through to your apps.
+
+<details>
+<summary>Windows requirements</summary>
 
 The portable app is unsigned. It uses .NET Framework 4.8 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). It does not add itself to startup.
+
+</details>
+
+## Play
+
+**Throw Dot.** Left-drag and let go in motion. A fast flick sends Dot tumbling. Pause before releasing to set it down gently.
+
+![Dot stretches with the throw, bounces against both edges and settles.](docs/throw.gif)
+
+| Stretch and pin | Wink and spin |
+| :--- | :--- |
+| ![Dot stretches an eye and cheek, then springs back.](docs/stretch.gif) | ![Dot winks, spins around and faces forward again.](docs/spin.gif) |
+| **Right-drag** a cheek or an eye. Release to launch. Hold **Shift** to pin up to six points, then release Shift to spring back. | **Click an eye** for a wink. **Double-click** for a spin. Leave Dot in **Auto** to see what it does on its own. |
+
+Press **A** for Auto, **1–4** for Calm, Curious, Playful or Sleepy, and **M** to toggle sound.
+
+## In your browser
+
+[Open Dot](https://itchson.github.io/dot/) and play immediately. Press **F** for full screen and click the black background to show the controls. On a touch screen, drag to stretch and use **Pin** to hold a pose.
+
+[![The browser edition with sound, snapshot and full-screen buttons above Dot and five moods below.](docs/browser.jpg)](https://itchson.github.io/dot/)
 
 ## How it works
 

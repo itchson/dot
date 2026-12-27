@@ -15,9 +15,9 @@ using Microsoft.Web.WebView2.Wpf;
 
 [assembly: AssemblyTitle("Desktop Dot Companion")]
 [assembly: AssemblyProduct("Desktop Dot Companion")]
-[assembly: AssemblyDescription("A fan-made interactive fidget toy")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyDescription("OpenAI Fan-made fidget toy (unofficial)")]
+[assembly: AssemblyVersion("1.0.1.0")]
+[assembly: AssemblyFileVersion("1.0.1.0")]
 
 // The per-pixel alpha of a layered WPF window doubles as its Windows hit mask.
 // The WebView draws only the mascot. The desktop is never sampled or copied.
@@ -135,7 +135,7 @@ partial class Dot : Window {
                     Fail("The graphics process stopped. Please reopen Dot.");
             };
             tray.Icon = System.Drawing.Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
-            tray.Text = "Desktop Dot Companion   •   Fan-made fidget toy";
+            tray.Text = "Desktop Dot Companion   •   OpenAI Fan-made";
             tray.MouseClick += (s,e) => OpenPanel();
             tray.Visible = true;
             Microsoft.Win32.SystemEvents.DisplaySettingsChanged += OnDisplayChange;

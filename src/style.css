@@ -77,15 +77,16 @@ a { color:inherit; pointer-events:auto; text-underline-offset:3px }
   .brand a, .platform { display:none }
   #desktop { margin-left:0; padding:0 13px; gap:6px; font-size:13px }
 }
-@media (max-width:415px) {
+@media (max-width:445px) {
   #desktop svg { display:none }
   nav { gap:5px }
 }
 @media (max-width:500px) {
-  #camera, h1 small span { display:none }
+  #camera { display:none }
   h1 small { font-size:11px }
 }
-@media (max-width:385px) { h1 svg {display:none} }
+@media (max-width:410px) { h1 svg { display:none } }
+
 @media (hover:hover) {
   nav button:hover, :is(#close,.dismiss):hover, #pin:hover { background:#303030 }
   nav [data-tip]:hover::after { opacity:1; transition-delay:.45s }
@@ -124,4 +125,5 @@ a { color:inherit; pointer-events:auto; text-underline-offset:3px }
 @media (prefers-reduced-motion:reduce) { * { transition:none!important } }
 @media (max-width:410px) { #hint { font-size:11px; text-align:center } #hint .idle { gap:2px; flex-wrap:wrap; justify-content:center } }
 #sound[aria-pressed=true] .off, #sound[aria-pressed=false] .on { display:none }
-@media (max-width:348px) { nav { gap:4px } nav button { width:34px; height:34px } }
+@media (max-width:385px) { header { padding-inline:10px } nav { gap:4px } h1 small { font-size:10px } }
+@media (max-width:359px) { nav button { width:34px; height:34px } }

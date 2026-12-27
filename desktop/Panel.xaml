@@ -52,7 +52,7 @@
         <Button Name="Center">Recenter</Button>
         <Button Name="Exit">Quit Dot</Button>
       </UniformGrid>
-      <TextBlock HorizontalAlignment="Center" FontSize="11" Foreground="#999" Margin="0,12,0,0">Fan-made fidget toy · Unaffiliated with OpenAI</TextBlock>
+      <TextBlock HorizontalAlignment="Center" FontSize="11" Foreground="#999" Margin="0,12,0,0">OpenAI Fan-made · Unofficial fidget toy</TextBlock>
     </StackPanel>
   </Border>
 </Window>

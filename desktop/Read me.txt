@@ -1,5 +1,5 @@
 Desktop Dot Companion
-A fan-made fidget toy for Windows x64. Separate from Codex.
+OpenAI Fan-made. An unofficial fidget toy for Windows x64, separate from Codex.
 
 Keep the four application files together. Run Dot.exe to put the character on
 your desktop. It uses Microsoft Edge WebView2 and .NET Framework 4.8.
