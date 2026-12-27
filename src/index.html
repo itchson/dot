@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Dot — A fan-made fidget toy</title>
+<meta name="description" content="Toss Dot across the screen, stretch a cheek, or wait for a little yawn. Play with this fan-made fidget toy in your browser or on your desktop.">
+<link rel="canonical" href="https://itchson.github.io/dot/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://itchson.github.io/dot/">
+<meta property="og:title" content="Dot — A fan-made fidget toy">
+<meta property="og:description" content="Toss, stretch and play with Dot in your browser. A fan-made fidget toy.">
+<meta property="og:image" content="https://itchson.github.io/dot/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dot, a soft white six-lobed creature with two glossy eyes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,/*ICON*/">
+<style>/*CSS*/</style>
+</head>
+<body>
+<main>
+  <canvas aria-label="Dot, an interactive white soft body" aria-describedby="hint" tabindex="0"></canvas>
+  <header>
+    <div class="brand">
+      <h1><!--MARK--><span>Dot<small>Fan-made <span>fidget </span>toy</small></span></h1>
+      <a href="https://github.com/itchson/dot" target="_blank" rel="noopener noreferrer">GitHub
+        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M4.5 4H12v7.5"/></svg>
+      </a>
+    </div>
+    <nav aria-label="View controls">
+      <button id="sound" aria-label="Mute sound" aria-pressed="true" aria-keyshortcuts="M" data-tip="Mute sound">
+        <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4.5v15L7 15H3z"/><path class="on" d="M16 8a5.6 5.6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg>
+      </button>
+      <button id="camera" aria-label="Save snapshot" data-tip="Save snapshot">
+        <svg viewBox="0 0 24 24"><path d="M4.5 6.8h2.4l1.6-2.6h7l1.6 2.6h2.4A2.5 2.5 0 0 1 22 9.3v8.2a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5V9.3a2.5 2.5 0 0 1 2.5-2.5Z"/><circle cx="12" cy="13" r="4.1"/></svg>
+      </button>
+      <button id="expand" aria-label="Full screen" aria-keyshortcuts="F" data-tip="Full screen (F)">
+        <svg viewBox="0 0 24 24"><path d="M9 4H5a1 1 0 0 0-1 1v4m11-5h4a1 1 0 0 1 1 1v4M4 15v4a1 1 0 0 0 1 1h4m11-5v4a1 1 0 0 1-1 1h-4"/></svg>
+      </button>
+      <button id="help" aria-label="How to play" data-tip="How to play" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24"><path d="M8 8.05C8.45 3 16.1 3.1 16.1 8c0 3.75-4.1 3.2-4.1 6.4" stroke-width="2.1"/><circle cx="12" cy="18.95" r="1.28" stroke="none" fill="currentColor"/></svg>
+      </button>
+      <button id="desktop" aria-label="Download Desktop Dot Companion" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+        <span>Download<span class="platform"> Desktop Dot<span class="long-name"> Companion</span></span></span>
+      </button>
+    </nav>
+  </header>
+  <footer>
+    <div role="group" aria-label="Dot’s mood" class="moods">
+      <button aria-pressed="true" aria-keyshortcuts="A" title="Let Dot choose">
+        <svg viewBox="0 0 24 24"><path d="M2 12h3l3-8 4.3 16 3.2-11 2.1 5 1.6-2H22"/></svg>
+        Auto
+      </button>
+      <button aria-pressed="false" aria-keyshortcuts="1">
+        <svg viewBox="0 0 24 24"><path d="M2 8c3.5 0 3.5-3 7-3s5 5 8.5 5c2.3 0 3.3-1.4 4.5-2M2 14c3.5 0 3.5-3 7-3s5 5 8.5 5c2.3 0 3.3-1.4 4.5-2M2 20c3.5 0 3.5-3 7-3s5 5 8.5 5" transform="translate(0 -1)"/></svg>
+        Calm
+      </button>
+      <button aria-pressed="false" aria-keyshortcuts="2">
+        <svg viewBox="0 0 24 24"><ellipse cx="6.5" cy="12.8" rx="4" ry="6.3"/><ellipse cx="17.5" cy="11.4" rx="4" ry="6.3"/><path d="M7.8 11.8v2m11-3.5v2" stroke-width="2.3"/></svg>
+        Curious
+      </button>
+      <button aria-pressed="false" aria-keyshortcuts="3">
+        <svg viewBox="0 0 24 24"><path d="M10.2 4.5C11.7 11 12 11.4 18.4 13c-6.4 1.5-6.7 1.9-8.2 8.5C8.6 14.9 8.3 14.5 2 13c6.3-1.6 6.6-2 8.2-8.5ZM18.8 2v6m-3-3h6"/></svg>
+        Playful
+      </button>
+      <button aria-pressed="false" aria-keyshortcuts="4">
+        <svg viewBox="0 0 24 24"><path d="M20.9 14.1A9.05 9.05 0 1 1 9.9 3a8.2 8.2 0 0 0 11 11.1Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>
+        Sleepy
+      </button>
+    </div>
+    <div id="hint" data-mode="idle" aria-live="polite">
+      <span class="idle">Left-drag to throw · Right-drag to stretch · <kbd><svg viewBox="0 0 16 16"><path d="M8 1.8 1.5 8h3.3v5.4h6.4V8h3.3Z"/></svg>Shift</kbd> to pin</span>
+      <span class="shift">Right-drag to pin. Release Shift to let go.</span>
+      <span class="touch">Drag to stretch and launch</span>
+      <span class="pin">Drag to pin more spots</span>
+      <button id="pin" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m13 3 8 8m-2-2-5.5 5.5-.5 4-7.5-7.5 4-.5L15 5m-6 10-6 6"/></svg><span>Pin</span></button>
+    </div>
+  </footer>
+  <p id="status" role="status"></p>
+  <div id="error" hidden><h2>Dot needs WebGL 2</h2><p>Try a browser with hardware acceleration enabled, or <a href="https://github.com/itchson/dot/releases/latest">download Desktop Dot Companion</a>.</p></div>
+  <noscript>Enable JavaScript to play with Dot.</noscript>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
+  <h2 id="guide">Playing with Dot</h2>
+  <p>Tap Dot for a bounce, tap an eye for a wink, or double-click for a spin.</p>
+  <p class="mouse-guide">Left-drag to carry Dot, then let go in motion to throw. Right-drag any part, including an eye, to stretch and launch in the direction you pull. Hold <b>Shift</b> to pin several spots, then release it to spring back in place.</p>
+  <p class="touch-guide">Drag to stretch and launch. Tap <b>Pin</b> to hold several stretches and <b>Release</b> to spring back in place.</p>
+  <p><b>Auto</b> lets Dot explore, react and doze off. The other moods stay on until you change them. The camera saves a PNG of the pose.</p>
+  <dl>
+    <div><dt>Auto or manual mood</dt><dd>A or 1 – 4</dd></div>
+    <div><dt>Poke</dt><dd>Space</dd></div>
+    <div><dt>Stretch</dt><dd>Shift + arrows</dd></div>
+    <div><dt>Recenter</dt><dd>R</dd></div>
+    <div><dt>Full screen</dt><dd>F</dd></div>
+    <div><dt>Toggle sound</dt><dd>M</dd></div>
+    <div><dt>Spin</dt><dd>S</dd></div>
+    <div><dt>Release pins</dt><dd>Esc</dd></div>
+  </dl>
+  <small>A fan-made fidget toy. Unaffiliated with OpenAI and separate from Codex.</small>
+</dialog>
+<dialog id="download" aria-labelledby="get-title">
+  <button class="dismiss" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="emblem"><!--MARK--></div>
+  <h2 id="get-title">Desktop Dot Companion</h2>
+  <p>A little fidget toy that floats above your windows. Toss it across the screen or leave it to nap in a corner.</p>
+  <a class="primary" href="https://github.com/itchson/dot/releases/latest/download/Desktop-Dot-Companion-x64.zip">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+    Download ZIP
+  </a>
+  <small>Windows x64 · Portable ZIP · Unsigned</small>
+  <p>Extract the whole ZIP and open <b>Dot.exe</b>. Right-click Dot for settings or to quit.</p>
+  <div class="links"><a href="https://github.com/itchson/dot/releases/latest" target="_blank" rel="noopener noreferrer">Release notes</a><a href="https://github.com/itchson/dot" target="_blank" rel="noopener noreferrer">Source on GitHub</a></div>
+  <small>Fan-made toy. Unaffiliated with OpenAI and separate from Codex.</small>
+</dialog>
+<script>/*JS*/</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+node_modules/
+work/
+*.log
+/Dot/
+/Dot.html
+/Dot-*.zip
+/Dot-in-motion.mp4
+/dist/
+*.user
+.DS_Store
+Thumbs.db
+.env*

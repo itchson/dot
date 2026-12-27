@@ -1,0 +1,24 @@
+Desktop Dot Companion
+A fan-made fidget toy for Windows x64. Separate from Codex.
+
+Keep the four application files together. Run Dot.exe to put the character on
+your desktop. It uses Microsoft Edge WebView2 and .NET Framework 4.8.
+
+Left-drag to carry Dot. Let go in motion to throw. Pause first to set it down.
+Right-drag the body or either eye. Let go to launch in the pull direction.
+Hold Shift as you release to pin a stretch. Repeat to pin other spots.
+Let go of Shift to spring back in place. Escape clears the pins.
+
+Tap for a bounce, tap an eye to wink, or double-click to spin.
+Right-click without dragging or use the notification-area icon for controls.
+With Dot focused, press A for Auto, 1 to 4 for a mood, S to spin or M to mute.
+Right-click and choose Quit Dot to close it.
+
+Auto responds to nearby pointer motion and recent play. Dot eventually naps.
+Click to wake it up. Dot stays in the part of the desktop you leave it in.
+Drag between displays to change screens. Throws bounce within the current
+screen's usable area, keeping the taskbar clear.
+
+The character runs locally. It does not read your screen or microphone.
+The voice and effects were generated with OpenAI Sound. This is a fan
+interpretation based on supplied artwork and is unaffiliated with OpenAI.
