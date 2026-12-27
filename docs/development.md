@@ -1,4 +1,6 @@
-# Building Dot
+# Building Desktop Dot Companion
+
+The project was vibe-coded with Codex and GPT-6.3 Astra. All vocal takes and sound effects were generated with OpenAI Sound. These tools were used during development. Playback and animation run locally.
 
 The browser page and Windows app share one Three.js scene. Both builds bundle the renderer, procedural materials, animation, input and sound locally. The interaction loop has no API or account dependency.
 
@@ -14,7 +16,7 @@ pnpm build
 
 Open `Dot.html` directly or serve `dist/` from a static host. To preview the site locally with Python, run `python -m http.server 8000 --bind 127.0.0.1 --directory dist` and open [localhost](http://127.0.0.1:8000/).
 
-The Pages branch contains only `dist/index.html`, `dist/preview.jpg` and `dist/.nojekyll`. The preview is for link unfurls. The app itself fits into a single HTML file. The production build excludes the diagnostic scene handle.
+The Pages branch mirrors `dist/`. The share preview is `preview.jpg`, and `demo.mp4` loads only when someone opens the demo link. The app itself fits into a single HTML file. The production build excludes the diagnostic scene handle.
 
 ## Windows x64
 

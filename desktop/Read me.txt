@@ -1,8 +1,8 @@
 Desktop Dot Companion
-OpenAI Fan-made. An unofficial fidget toy for Windows x64, separate from Codex.
+OpenAI Fan-made. An unofficial fidget toy for Windows x64.
 
-Keep the four application files together. Run Dot.exe to put the character on
-your desktop. It uses Microsoft Edge WebView2 and .NET Framework 4.8.
+Extract the whole folder and run Dot.exe. Keep the DLLs beside it.
+Dot uses Microsoft Edge WebView2 and .NET Framework 4.8.
 
 Left-drag to carry Dot. Let go in motion to throw. Pause first to set it down.
 Right-drag the body or either eye. Let go to launch in the pull direction.
@@ -19,6 +19,10 @@ Click to wake it up. Dot stays in the part of the desktop you leave it in.
 Drag between displays to change screens. Throws bounce within the current
 screen's usable area, keeping the taskbar clear.
 
-The character runs locally. It does not read your screen or microphone.
-The voice and effects were generated with OpenAI Sound. This is a fan
-interpretation based on supplied artwork and is unaffiliated with OpenAI.
+Dot runs locally without Codex. It doesn't read your screen or microphone.
+
+I vibe-coded Desktop Dot Companion with Codex and GPT-6.3 Astra. I used
+OpenAI Sound to generate every voice and sound effect. Dot's motion shapes
+what you hear, from a rising squeak as you stretch a cheek to a thump on impact.
+
+This independent fan project is unaffiliated with OpenAI.

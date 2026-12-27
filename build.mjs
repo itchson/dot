@@ -26,6 +26,7 @@ if (!desktop && !test) {
   await mkdir('dist', { recursive: true })
   await copyFile(output, 'dist/index.html')
   await copyFile('docs/preview.jpg', 'dist/preview.jpg')
+  await copyFile('docs/demo.mp4', 'dist/demo.mp4')
   await writeFile('dist/.nojekyll', '')
 }
 

@@ -30,8 +30,8 @@
     <StackPanel>
       <DockPanel Margin="4,0,0,14">
         <Button Name="Dismiss" DockPanel.Dock="Right" Width="34" Content="&#xE8BB;" FontFamily="Segoe MDL2 Assets" FontSize="12" ToolTip="Close"/>
-        <Button Name="Sound" DockPanel.Dock="Right" Width="89" FontSize="12" ToolTip="Toggle sound (M)">Sound on</Button>
-        <TextBlock VerticalAlignment="Center" FontSize="20" FontWeight="SemiBold" Text="Desktop Dot"/>
+        <Button Name="Sound" DockPanel.Dock="Right" Width="76" FontSize="12" ToolTip="Toggle sound (M)">Sound on</Button>
+        <TextBlock VerticalAlignment="Center" FontSize="16" FontWeight="SemiBold" Text="Desktop Dot Companion"/>
       </DockPanel>
       <UniformGrid Rows="1">
         <Button Name="Mood4" ToolTip="Let Dot choose (A)">Auto</Button>

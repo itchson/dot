@@ -16,8 +16,8 @@ using Microsoft.Web.WebView2.Wpf;
 [assembly: AssemblyTitle("Desktop Dot Companion")]
 [assembly: AssemblyProduct("Desktop Dot Companion")]
 [assembly: AssemblyDescription("OpenAI Fan-made fidget toy (unofficial)")]
-[assembly: AssemblyVersion("1.0.1.0")]
-[assembly: AssemblyFileVersion("1.0.1.0")]
+[assembly: AssemblyVersion("1.0.2.0")]
+[assembly: AssemblyFileVersion("1.0.2.0")]
 
 // The per-pixel alpha of a layered WPF window doubles as its Windows hit mask.
 // The WebView draws only the mascot. The desktop is never sampled or copied.
