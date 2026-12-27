@@ -70,9 +70,26 @@ function start() {
     touch: e.pointerType === 'touch',
     cancel: e.type !== 'pointerup',
   })
-  canvas.oncontextmenu = (e) => e.preventDefault()
+  // On Windows, contextmenu can arrive after pointer capture ends, targeting
+  // the newly opened dialog or a control under the end of a stretch.
+  let rightPress = false
+  const clearPress = () => {
+    rightPress = false
+  }
+  window.addEventListener('pointerdown', clearPress, true)
+  window.addEventListener('pointercancel', clearPress)
+  window.addEventListener('blur', clearPress)
+  window.addEventListener(
+    'contextmenu',
+    (e) => {
+      if (e.target === canvas || (rightPress && e.button === 2)) e.preventDefault()
+      clearPress()
+    },
+    true
+  )
   canvas.onpointerdown = (e) => {
     if (input.down(pointer(e))) {
+      rightPress = e.button === 2
       e.preventDefault()
       canvas.setPointerCapture(e.pointerId)
     } else if (document.fullscreenElement && !input.active) {

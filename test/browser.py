@@ -31,6 +31,10 @@ with sync_playwright() as p:
         test.evaluate("(n)=>{for(let i=0;i<n;i++)stage.render(1/60)}", count)
 
     # Real Chromium pointer capture and keyboard events.
+    test.evaluate("""() => {
+        window.menus = []
+        window.addEventListener('contextmenu', e => menus.push(e.defaultPrevented))
+    }""")
     test.mouse.move(x + 0.74 * r, y)
     test.keyboard.down("Shift")
     test.mouse.down(button="right")
@@ -72,8 +76,20 @@ with sync_playwright() as p:
     render(16)
     test.mouse.click(x, y, button="right")
     assert test.locator("dialog[aria-labelledby=guide]").is_visible()
+    # Windows dispatches contextmenu after pointerup and can target the new dialog.
+    assert test.evaluate("menus.length > 0 && menus.every(Boolean)")
+    test.mouse.click(x, y, button="right")
+    assert test.evaluate("menus.at(-1) === false")
     test.keyboard.press("Escape")
     assert not test.locator("dialog[aria-labelledby=guide]").is_visible()
+    test.mouse.move(x, y)
+    test.mouse.down(button="right")
+    button = test.locator("#desktop").bounding_box()
+    test.mouse.move(button["x"] + 20, button["y"] + 20, steps=4)
+    test.mouse.up(button="right")
+    assert test.evaluate("menus.at(-1) === true")
+    assert not test.locator("dialog[open]").count()
+    test.keyboard.press("r")
     # Losing focus cancels all motion loops and captures.
     test.keyboard.down("Shift")
     test.mouse.move(x, y)
